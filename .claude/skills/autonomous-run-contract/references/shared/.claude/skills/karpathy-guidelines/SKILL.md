@@ -11,7 +11,7 @@ risk_class: medium
 
 # Karpathy guidelines (deliberate coding pass)
 
-[`.claude/rules/sdlc-core.md`](../../rules/sdlc-core.md) keeps the short version always on. This skill is
+`.claude/rules/sdlc-core.md` keeps the short version always on. This skill is
 the *active checklist* to run when a task is ambiguous, multi-step, or high-stakes.
 
 ## When to use
