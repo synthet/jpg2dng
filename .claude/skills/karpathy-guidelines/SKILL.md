@@ -11,9 +11,8 @@ risk_class: medium
 
 # Karpathy guidelines (deliberate coding pass)
 
-The four guardrails in [`.claude/rules/karpathy-coding.md`](references/shared/.claude/rules/karpathy-coding.md) are
-always on. This skill is the *active checklist* to run when a task is ambiguous, multi-step, or
-high-stakes — turn the guardrails into explicit steps before and during implementation.
+[`.claude/rules/sdlc-core.md`](references/shared/.claude/rules/sdlc-core.md) keeps the short version always on. This skill is
+the *active checklist* to run when a task is ambiguous, multi-step, or high-stakes.
 
 ## When to use
 
