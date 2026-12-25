@@ -1,4 +1,6 @@
-# jpg2dng
+<img src="assets/icon-256.png" width="96" height="96" alt="JPG2DNG icon">
+
+# JPG2DNG
 
 Convert an sRGB JPEG into a 16-bit, three-channel **LinearRaw DNG** with the Adobe DNG SDK. The image is decoded, inverse sRGB transfer is applied, and the linear RGB samples are stored in a DNG. This does **not** recover Nikon sensor data, create a NEF, or restore clipped highlights.
 
